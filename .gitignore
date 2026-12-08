@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-*/
+# Build
+build/
+dist/
+installer_output/
+version_info.txt
+*.spec.bak
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
